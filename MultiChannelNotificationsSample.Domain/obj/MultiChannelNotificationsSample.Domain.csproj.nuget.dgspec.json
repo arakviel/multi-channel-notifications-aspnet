@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/arakviel/RiderProjects/MultiChannelNotificationsSample/MultiChannelNotificationsSample.Domain/MultiChannelNotificationsSample.Domain.csproj": {}
+  },
+  "projects": {
+    "/home/arakviel/RiderProjects/MultiChannelNotificationsSample/MultiChannelNotificationsSample.Domain/MultiChannelNotificationsSample.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/arakviel/RiderProjects/MultiChannelNotificationsSample/MultiChannelNotificationsSample.Domain/MultiChannelNotificationsSample.Domain.csproj",
+        "projectName": "MultiChannelNotificationsSample.Domain",
+        "projectPath": "/home/arakviel/RiderProjects/MultiChannelNotificationsSample/MultiChannelNotificationsSample.Domain/MultiChannelNotificationsSample.Domain.csproj",
+        "packagesPath": "/home/arakviel/.nuget/packages/",
+        "outputPath": "/home/arakviel/RiderProjects/MultiChannelNotificationsSample/MultiChannelNotificationsSample.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/arakviel/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/nix/store/sbxkp34sjn2x01b6f90pm9mm0qlhr3w3-dotnet-sdk-9.0.303/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
